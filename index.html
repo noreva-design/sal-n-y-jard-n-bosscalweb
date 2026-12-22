@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salón y Jardín Bosscal | Eventos en Durango</title>
+<meta name="description" content="Salón techado y jardín para bodas, XV años, bautizos y posadas de 50 a 400 personas en Durango. WhatsApp 618 146 1854.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Salón y Jardín Bosscal">
+<meta property="og:description" content="Salón techado y jardín para tu fiesta, de 50 a 400 personas, en Durango.">
+<meta property="og:image" content="assets/og.jpg">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2323221c' d='M0 0h16v32H0z'/%3E%3Cpath fill='%232c7a35' d='M16 0h16v32H16z'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/gabarito.woff2" crossorigin>
+<style>
+@font-face{font-family:"Gabarito";font-weight:400 800;src:url(assets/fonts/gabarito.woff2) format("woff2");font-display:swap}
+:root{
+  --tinta:#14261a;--pasto:#1f6a2c;--pasto2:#17521f;--lima:#c9e88f;--noche:#23221c;--foco:#ffe07d;--papel:#fff;--claro:#eef5e4;
+  --out:cubic-bezier(.23,1,.32,1);--g:clamp(1.25rem,4.5vw,4.5rem);--y:clamp(4.5rem,9vw,8rem)
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;scrollbar-color:var(--pasto) var(--claro);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.1875rem/1.5 "Gabarito","Trebuchet MS",sans-serif;overflow-x:clip}
+::selection{background:var(--lima);color:var(--tinta)}
+img,iframe{display:block;max-width:100%}img{height:auto}
+h1,h2,h3,p,ul,dl,dd,fieldset{margin:0;padding:0;border:0}ul{list-style:none}
+h1,h2,h3{font-weight:700;line-height:1;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(2.5rem,5.6vw,4.75rem)}
+p{max-width:52ch;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--pasto);outline-offset:3px}
+.osc :focus-visible,.verde :focus-visible{outline-color:var(--foco)}
+.wrap{max-width:88rem;margin-inline:auto;padding-inline:var(--g)}
+.sec{padding-block:var(--y)}
+.osc{background:var(--noche);color:#fff}
+.verde{background:var(--pasto);color:#fff}
+.salto{position:absolute;left:-999px}.salto:focus{left:1rem;top:1rem;z-index:99;background:#fff;padding:.6rem 1rem}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:3.4rem;padding:.6rem 1.5rem;border-radius:12px;border:2px solid transparent;font:600 1.1875rem/1.1 "Gabarito",sans-serif;text-decoration:none;cursor:pointer;transition:transform 160ms var(--out),background-color 200ms ease}
+.btn:active{transform:scale(.97)}
+.btn svg{width:1.3em;height:1.3em;flex:none}
+.lleno{background:var(--pasto);color:#fff}
+.linea{border-color:currentColor;background:none}
+.luz{background:var(--foco);color:var(--noche)}
+@media(hover:hover) and (pointer:fine){.lleno:hover{background:var(--pasto2)}.linea:hover{background:#0000000f}.luz:hover{background:#fff}}
+.acc{display:flex;flex-wrap:wrap;gap:.75rem}
+
+.top{position:sticky;top:0;z-index:20;background:var(--papel)}
+.top .wrap{display:flex;align-items:center;gap:1.75rem;min-height:5.5rem}
+.logo{margin-right:auto}.logo img{width:5.3rem}
+.top nav{display:flex;gap:1.75rem}
+.top nav a{text-decoration:none;font-weight:500;padding:.6rem 0;font-size:1.0625rem}
+@media(hover:hover){.top nav a:hover{text-decoration:underline}}
+.top .btn{min-height:2.8rem;padding:.4rem 1.15rem;font-size:1.0625rem}
+
+/* portada: salon a la izquierda, jardin a la derecha */
+.portada{display:flex;flex-direction:column;height:calc(100vh - 5.5rem);height:calc(100svh - 5.5rem);min-height:36rem;max-height:72rem}
+.portada .txt{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 3rem;align-items:end;padding-block:clamp(.5rem,1.5vw,1.25rem) clamp(1.5rem,2.6vw,2.25rem)}
+h1{font-size:clamp(3rem,7.2vw,6rem);line-height:.92;font-weight:800}
+.lead{font-size:clamp(1.1875rem,1.6vw,1.4rem);line-height:1.35;margin-bottom:1.2rem}
+.dos{--c:50%;position:relative;flex:1;width:100%;max-width:2048px;margin-inline:auto;overflow:hidden;min-height:17rem}
+.dos[data-ver=salon]{--c:84%}.dos[data-ver=jardin]{--c:16%}
+.dos img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dos .s img{object-position:0 62%}
+.dos .j{position:absolute;inset:0;clip-path:inset(0 0 0 var(--c));transition:clip-path 650ms var(--out)}
+.dos .j img{object-position:100% 55%}
+.dos button{position:absolute;inset-block:0;border:0;padding:0;background:none;cursor:pointer;font:700 clamp(1.75rem,4vw,3.25rem)/1 "Gabarito",sans-serif;letter-spacing:-.02em;color:#fff}
+.dos .bs{left:0;width:var(--c)}.dos .bj{left:var(--c);right:0}
+.dos button span{position:absolute;bottom:clamp(.75rem,2vw,1.75rem);padding:.42em .6em .46em;border-radius:12px;white-space:nowrap;transition:transform 160ms var(--out)}
+.dos .bs span{left:clamp(.75rem,2vw,1.75rem);background:var(--noche);color:var(--foco)}
+.dos .bj span{right:clamp(.75rem,2vw,1.75rem);background:var(--pasto)}
+.dos button:active span{transform:scale(.97)}
+.dos button:focus-visible{outline:4px solid var(--foco);outline-offset:-6px}
+
+.para .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2.5rem 5rem;align-items:end}
+.num{font-size:clamp(3.75rem,12vw,10rem);font-weight:800;line-height:.84;letter-spacing:-.045em}
+.num small{display:block;font-size:clamp(1.5rem,3vw,2.5rem);font-weight:600;letter-spacing:-.02em;line-height:1.15;margin-top:.9rem}
+.para p{font-size:clamp(1.375rem,2.2vw,1.875rem);line-height:1.3;font-weight:500;text-wrap:balance}
+
+.techo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:2rem clamp(2rem,5vw,5rem);align-items:end}
+.techo p{margin-top:1.3rem}
+.techo img{width:100%}
+.piso{padding-top:0}
+.piso .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:2rem clamp(2rem,5vw,5rem);align-items:center}
+.piso img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 100%}
+.piso p{margin-top:1.3rem}
+
+.cer .f{max-width:2048px;margin-inline:auto}
+.cer .f img{width:100%;height:min(88vh,64vw);object-fit:cover;object-position:50% 25%}
+.cer .wrap{padding-block:clamp(2.25rem,4vw,3.75rem) var(--y);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.2rem 4rem;align-items:end}
+
+.paq h2{max-width:15ch}
+.paq h2+p{margin-top:1.2rem}
+.lista{margin-top:clamp(2.5rem,5vw,4.5rem);columns:2;column-gap:clamp(2rem,6vw,6rem)}
+.lista>div{break-inside:avoid;padding-bottom:2.75rem}
+.lista h3{font-size:clamp(1.6rem,2.6vw,2.25rem);color:var(--pasto);margin-bottom:.9rem}
+.lista li{padding:.55rem 0;border-top:1px solid #14261a33;font-size:1.25rem;line-height:1.3}
+
+.nav .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2.5rem clamp(2rem,5vw,5rem);align-items:center}
+.nav img{width:100%;max-width:1120px}
+.nav p{margin-block:1.3rem}
+.nav ul{font-size:1.25rem;margin-bottom:2rem}
+.nav li{padding:.5rem 0;border-top:1px solid #ffffff40}
+
+.preg .wrap,.llega .wrap,.cita .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:2.5rem clamp(2rem,5vw,5rem)}
+.preg{background:var(--claro)}
+.preg dt{font-weight:700;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em}
+.preg dd{margin-top:.35rem;font-size:1.25rem}
+.preg dl{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 3rem}
+.llega dl{margin:1.8rem 0 2rem;display:grid;gap:1.1rem}.llega dt{font-weight:700}.llega dd{line-height:1.4}
+.mapa{min-height:27rem;background:var(--claro)}.mapa iframe{width:100%;height:100%;border:0}
+
+.cita h2+p{margin-top:1.3rem}
+.tel{display:inline-block;margin-top:1.4rem;font-size:clamp(2rem,3.6vw,3rem);font-weight:700;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+form{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+form label{display:grid;gap:.4rem;font-weight:600}.todo{grid-column:1/-1}
+form input:not([type=radio]),form select{width:100%;min-height:3.4rem;padding:.5rem 1rem;border:2px solid #fff;border-radius:12px;background:#fff;color:var(--tinta);font:400 1.1875rem "Gabarito",sans-serif}
+.esp legend{font-weight:600;margin-bottom:.4rem}
+.esp div{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.esp label{position:relative;display:block;text-align:center}
+.esp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.esp span{display:grid;place-items:center;min-height:3.4rem;border:2px solid #ffffff99;border-radius:12px;transition:background-color 160ms ease}
+.esp input:checked+span{background:#fff;color:var(--pasto2);border-color:#fff}
+.esp input:focus-visible+span{outline:3px solid var(--foco);outline-offset:3px}
+.error{font-weight:700;color:var(--foco)}.error:empty{margin-top:-1.25rem}
+
+.pie{padding-block:2.5rem}
+.pie .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center}
+.pie img{width:6.5rem;margin-right:auto}.pie a{padding:.5rem 0}
+.barra{display:none}
+
+@media(max-width:62rem){.top nav{display:none}}
+@media(max-width:48rem){
+  html{scroll-padding-top:4.25rem}
+  .top .wrap{min-height:4.75rem}.logo img{width:4.5rem}
+  .portada{height:calc(100svh - 4.75rem);min-height:33rem}
+  .portada .txt,.para .wrap,.techo .wrap,.piso .wrap,.cer .wrap,.nav .wrap,.preg .wrap,.llega .wrap,.cita .wrap{grid-template-columns:minmax(0,1fr)}
+  .portada .txt{gap:.8rem;padding-block:.4rem 1.2rem}
+  h1{font-size:clamp(2.9rem,14vw,4.25rem)}
+  .lead{margin-bottom:1rem}
+  .acc .btn{flex:1 1 9rem}
+  .dos .s img{object-position:22% 50%}.dos .j img{object-position:86% 50%}
+  .cer .f img{height:auto;aspect-ratio:1/1}
+  .lista{columns:1}.lista>div:last-child{padding-bottom:0}
+  .preg dl{grid-template-columns:1fr;gap:1.8rem}
+  .mapa{min-height:20rem}.mapa iframe{height:20rem}
+  .barra{position:fixed;inset:auto 0 0;z-index:19;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem var(--g) calc(.6rem + env(safe-area-inset-bottom));background:#fff;transform:translateY(105%);visibility:hidden;transition:transform 240ms var(--out),visibility 240ms}
+  .barra.ver{transform:none;visibility:visible}
+  .barra .btn{min-height:3rem;padding:.4rem}
+  .pie{padding-bottom:6.5rem}
+}
+@media(max-width:23rem){form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:1ms!important}}
+</style>
+</head>
+<body>
+<a class="salto" href="#para">Ir al contenido</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0-7.700 13.600L3 21l4.500-1.200A9 9 0 1 0 12 3Z"/><path d="M9 8.200c-.8.800-.7 2.300.8 4.200s3.500 3.200 4.900 2.600c.8-.4 1-1 .9-1.500l-1.700-.9-.9.900c-1-.4-1.900-1.300-2.400-2.300l.8-.9-.8-1.900c-.6-.3-1.200-.6-1.600-.2Z"/></g></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" d="M5 3.500h3.500l1.700 4.300-2.200 1.600a12 12 0 0 0 6.600 6.600l1.600-2.200 4.300 1.700V19a1.700 1.700 0 0 1-1.900 1.700A16.500 16.500 0 0 1 3.300 5.400 1.700 1.700 0 0 1 5 3.500Z"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#inicio"><img src="assets/logo.png" width="780" height="744" alt="Salón y Jardín Bosscal, inicio"></a>
+  <nav aria-label="Secciones"><a href="#salon">Salón</a><a href="#jardin">Jardín</a><a href="#paquete">Paquete</a><a href="#preguntas">Preguntas</a><a href="#llegar">Cómo llegar</a></nav>
+  <a class="btn lleno" href="#cita">Preguntar fecha</a>
+</div></header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="wrap txt">
+    <h1>¿Salón <br>o jardín?</h1>
+    <div><p class="lead">Aquí tienes los dos para tu boda, XV años, bautizo o posada, a 5 minutos del centro de Durango.</p>
+    <div class="acc">
+      <a class="btn lleno" target="_blank" rel="noopener" href="https://wa.me/526181461854?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20un%20evento."><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+      <a class="btn linea" href="tel:+526181461854"><svg aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+    </div></div>
+  </div>
+  <div class="dos" id="dos">
+    <div class="s"><img src="assets/salon.webp" width="2048" height="1300" fetchpriority="high" alt="Salón con techo de ondas y líneas de luz, pista de cristal iluminada y mesas a los lados"></div>
+    <div class="j"><img src="assets/jardin.webp" width="2048" height="1300" fetchpriority="high" alt="Jardín con pasto, palmeras y pérgola de madera bajo un cielo azul"></div>
+    <button class="bs" type="button" data-v="salon" aria-pressed="false" aria-label="Ver más del salón"><span>Salón</span></button>
+    <button class="bj" type="button" data-v="jardin" aria-pressed="false" aria-label="Ver más del jardín"><span>Jardín</span></button>
+  </div>
+</section>
+
+<section class="sec verde para" id="para"><div class="wrap">
+  <h2 class="num">50 a 400<small>personas</small></h2>
+  <p>Bodas, XV años, bautizos, posadas, cumpleaños y aniversarios.</p>
+</div></section>
+
+<section class="sec osc techo" id="salon"><div class="wrap">
+  <div><h2>Un techo que parece flor</h2><p>Las ondas llevan líneas de luz que recorren todo el salón.</p></div>
+  <img src="assets/techo.webp" width="2048" height="1440" loading="lazy" alt="Mesa redonda con sillas blancas bajo el techo de ondas con forma de flor">
+</div></section>
+
+<section class="sec osc piso"><div class="wrap">
+  <img src="assets/pista-azul.webp" width="1500" height="1536" loading="lazy" alt="Pista de cristal con luz azul y mesas alrededor">
+  <div><h2>Pista de cristal con luz</h2><p>Las mesas quedan a los lados y el ventanal da al jardín.</p></div>
+</div></section>
+
+<section class="cer verde" id="jardin">
+  <div class="f"><img src="assets/ceremonia.webp" width="2048" height="1400" loading="lazy" alt="Sillas blancas frente a una pérgola de madera con palmeras, listas para una ceremonia"></div>
+  <div class="wrap"><h2>Ceremonia afuera, fiesta adentro</h2><p>Puedes hacer la ceremonia en el jardín, frente a la pérgola, y pasar al salón para la recepción.</p></div>
+</section>
+
+<section class="sec paq" id="paquete"><div class="wrap">
+  <h2>Qué trae el paquete 1 de bodas y XV</h2>
+  <p>Es a partir de 10 mesas. Pregunta el costo para tu fecha y tus invitados.</p>
+  <div class="lista">
+    <div><h3>El lugar</h3><ul><li>Renta por 5 horas</li><li>Decoración de jardín o salón</li><li>Estacionamiento</li><li>Personal de limpieza y vigilancia</li></ul></div>
+    <div><h3>La mesa</h3><ul><li>Mesas redondas y sillas Tiffany blancas</li><li>Mantel negro o blanco con cubremantel</li><li>Loza, cristalería y cubiertos</li><li>Mesa de honor</li><li>Mesa de cristal para regalos o pastel</li></ul></div>
+    <div><h3>La comida</h3><ul><li>Entremés y banquete</li><li>Agua de jamaica, refresco y hielo</li><li>Meseros y personal de cocina</li><li>Servicio de copeo</li></ul></div>
+    <div><h3>La fiesta</h3><ul><li>Pista de cristal iluminada y 4 chisperos</li><li>DJ con sonido y luces</li><li>Letras gigantes, XV o LOVE</li><li>Invitaciones digitales</li></ul></div>
+  </div>
+</div></section>
+
+<section class="sec osc nav"><div class="wrap">
+  <img src="assets/noche.webp" width="1120" height="1000" loading="lazy" alt="Jardín de noche con focos colgados, palmeras iluminadas y un mariachi tocando">
+  <div><h2>¿Posada? También de desayuno</h2><p>El paquete de posada desayuno incluye:</p>
+    <ul><li>Chilaquiles verdes, frijoles y 2 tamales</li><li>Fruta y buñuelos de viento</li><li>Café y refrescos</li><li>Globos navideños para la foto</li></ul>
+    <a class="btn luz" href="#cita" data-e="una posada">Preguntar por mi posada</a></div>
+</div></section>
+
+<section class="sec preg" id="preguntas"><div class="wrap">
+  <h2>Lo que más conviene saber</h2>
+  <dl>
+    <div><dt>¿Se renta sin banquete?</dt><dd>Sí, puedes rentar solo el espacio.</dd></div>
+    <div><dt>¿Puedo llevar mi pastel?</dt><dd>Sí, puedes llevar el tuyo.</dd></div>
+    <div><dt>¿Se puede hacer la boda civil ahí?</dt><dd>Sí, en el mismo lugar.</dd></div>
+    <div><dt>¿Hasta qué hora puede durar?</dt><dd>Hasta las 3 de la mañana.</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec llega" id="llegar"><div class="wrap">
+  <div><h2>Ven a verlo</h2>
+    <dl><div><dt>Dirección</dt><dd>Blvd. Gral. Guadalupe Victoria 1122 Ote.<br>(antes Factor), 34039 Durango, Dgo.</dd></div>
+    <div><dt>Horario de atención</dt><dd>Todos los días, de 9 a.m. a 7 p.m.</dd></div>
+    <div><dt>En Google</dt><dd>4.9 de 5, con 104 opiniones</dd></div></dl>
+    <a class="btn lleno" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sal%C3%B3n%20y%20Jard%C3%ADn%20Bosscal%2C%20Durango">Cómo llegar</a></div>
+  <div class="mapa"><iframe title="Mapa: Salón y Jardín Bosscal, Durango" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=24.039,-104.6642352%20(Sal%C3%B3n%20y%20Jard%C3%ADn%20Bosscal)&amp;z=16&amp;output=embed"></iframe></div>
+</div></section>
+
+<section class="sec verde cita" id="cita"><div class="wrap">
+  <div><h2>Pregunta por tu fecha</h2><p>Al enviar se abre WhatsApp con tu mensaje escrito.</p><a class="tel" href="tel:+526181461854">618 146 1854</a></div>
+  <form id="f" novalidate>
+    <fieldset class="esp todo"><legend>¿Dónde la quieres?</legend><div>
+      <label><input type="radio" name="l" value="en el salón" checked><span>Salón</span></label>
+      <label><input type="radio" name="l" value="en el jardín"><span>Jardín</span></label>
+      <label><input type="radio" name="l" value="en salón y jardín"><span>Los dos</span></label>
+    </div></fieldset>
+    <label class="todo">Evento<select name="e"><option value="una boda">Boda</option><option value="unos XV años">XV años</option><option value="un bautizo">Bautizo</option><option value="una posada">Posada</option><option value="un cumpleaños">Cumpleaños</option><option value="un aniversario">Aniversario</option><option value="un evento">Otro evento</option></select></label>
+    <label>Fecha<input type="date" name="d" required></label>
+    <label>Personas<input type="number" name="n" min="1" max="2000" inputmode="numeric" placeholder="Ej. 150" required></label>
+    <p class="error todo" id="err" role="alert"></p>
+    <button class="btn luz todo" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Abrir WhatsApp</button>
+  </form>
+</div></section>
+</main>
+
+<footer class="pie"><div class="wrap">
+  <img src="assets/logo.png" width="780" height="744" alt="Salón y Jardín Bosscal" loading="lazy">
+  <a href="https://www.facebook.com/jardinbosscal" target="_blank" rel="noopener">Facebook</a>
+  <a href="https://www.instagram.com/jardinbosscal/" target="_blank" rel="noopener">Instagram</a>
+</div></footer>
+
+<div class="barra" id="barra">
+  <a class="btn lleno" target="_blank" rel="noopener" href="https://wa.me/526181461854?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20un%20evento."><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+  <a class="btn linea" href="tel:+526181461854"><svg aria-hidden="true"><use href="#tel"/></svg>Llamar</a>
+</div>
+
+<script>
+(function(){
+  var d=document,$=function(s){return d.querySelector(s)},$$=function(s){return [].slice.call(d.querySelectorAll(s))},f=$('#f'),dos=$('#dos');
+  // portada: tocar un lado lo abre, tocarlo otra vez lo regresa a la mitad
+  $$('#dos button').forEach(function(b){b.addEventListener('click',function(){
+    var v=dos.dataset.ver===b.dataset.v?'':b.dataset.v;dos.dataset.ver=v;
+    $$('#dos button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.v===v)});
+    if(v)f.l.value=v==='salon'?'en el salón':'en el jardín';
+  })});
+  $$('[data-e]').forEach(function(a){a.addEventListener('click',function(){f.e.value=a.dataset.e})});
+  var barra=$('#barra'),cita=$('#cita'),pend=false;
+  function pinta(){pend=false;var h=innerHeight;barra.classList.toggle('ver',scrollY>h*.8&&cita.getBoundingClientRect().top>h*.7)}
+  function pide(){if(!pend){pend=true;requestAnimationFrame(pinta)}}
+  addEventListener('scroll',pide,{passive:true});addEventListener('resize',pide);pinta();
+  var z=function(n){return ('0'+n).slice(-2)},t=new Date(),hoy=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate());
+  f.d.min=hoy;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var a=f.d.value,n=parseInt(f.n.value,10),m='',q=null;
+    if(!a){m='Elige la fecha de tu evento.';q=f.d}
+    else if(a<hoy){m='Esa fecha ya pasó. Elige otra.';q=f.d}
+    else if(!(n>0)){m='Escribe cuántas personas serán, aunque sea aproximado.';q=f.n}
+    $('#err').textContent=m;if(q){q.focus();return}
+    var p=a.split('-'),b=new Date(+p[0],p[1]-1,+p[2]).toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+    open('https://wa.me/526181461854?text='+encodeURIComponent('Hola, quiero preguntar por '+f.e.value+' '+f.l.value+'.\nFecha: '+b+'\nPersonas: '+n+'\n¿Está libre?'),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
